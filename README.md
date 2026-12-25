@@ -300,3 +300,5 @@ src/
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Not working? Report the error at: dcxputo@gmail.com
